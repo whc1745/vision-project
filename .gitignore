@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.venv/
+.env
+
+data/
+*.pkl
+
+*.pt
+*.pth
+*.npz
+
+outputs/
+outputs_*/
